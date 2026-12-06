@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+faces.sqlite3
+snapshots/
+logs/
+audio/
+.env
+best.pt
+face26n.pt
+models/

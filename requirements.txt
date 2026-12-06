@@ -1,0 +1,14 @@
+ultralytics>=8.4.0
+opencv-python>=4.9.0
+insightface>=0.7.3
+onnxruntime>=1.17.0
+faster-whisper>=1.0.0
+av>=11,<19
+sounddevice>=0.4.6
+soundfile>=0.12.1
+numpy>=1.26.0
+scipy>=1.11.0
+python-dotenv>=1.0.0
+google-genai>=2.3.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0

@@ -1,0 +1,1 @@
+"""Standalone InsightFace embedding component."""

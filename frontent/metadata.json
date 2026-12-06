@@ -1,0 +1,11 @@
+{
+  "name": "Remix AI Visual Memory Assistant",
+  "description": "Comprehensive healthcare and visual memory web application for patients and caretakers.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
